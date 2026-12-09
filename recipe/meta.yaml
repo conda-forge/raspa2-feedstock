@@ -1,5 +1,5 @@
 {% set name = "RASPA2" %}
-{% set version = "2.0.50" %}
+{% set version = "2.0.51" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/iRASPA/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: e831ea5325713b33333dd7cf89f5587386922a250b16fa7ec4d1eee3a53a29dd
+  sha256: 542a9a48193c6265ec67e1f2b516d8841a7319243c011e0eb816637239ac1afc
 
 build:
   number: 0
